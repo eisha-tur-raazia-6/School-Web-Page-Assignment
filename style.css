@@ -1,0 +1,90 @@
+/* Body Styling */
+body {
+  background-color: #c3c7ca; /* Background color */
+  font-family: Arial, sans-serif;
+  text-align: center; /* Proper alignment */
+}
+
+/* Headings */
+h1 {
+  color: darkblue; /* Text color */
+  margin-top: 20px;
+}
+
+h2 {
+  color: darkgreen;
+}
+
+h3 {
+  color: rgb(7, 49, 49);
+}
+
+/* Paragraph Styling */
+p {
+  color: #333;
+  font-size: 16px;
+  width: 80%;
+  margin: auto;
+}
+
+/* List Styling */
+ul {
+  list-style-type: round;
+  color: #4e290b;
+}
+
+/* Table Styling */
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 60%;
+}
+
+table,
+th,
+td {
+  border: 3px solid black; /* Table borders */
+  padding: 10px;
+}
+
+th {
+  background-color: rgb(57, 194, 137);
+}
+
+td {
+  color: rgb(44, 26, 2);
+}
+
+tr:nth-child(even) {
+  background-color: #a5e9e9;
+}
+
+/* Image Styling */
+img {
+  margin: 15px 0;
+}
+
+/* Footer Styling */
+footer {
+  background-color: rgb(102, 208, 235);
+  color: rgb(59, 78, 4);
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* Div Styling */
+.About {
+  background-color: #c3d690;
+}
+
+.Courses {
+  background-color: rgb(142, 118, 185);
+}
+
+.Fee {
+  background-color: rgb(145, 226, 125);
+}
+
+.Contact {
+  background-color: rgb(202, 147, 110);
+}
